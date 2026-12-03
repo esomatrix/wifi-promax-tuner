@@ -2,6 +2,8 @@
 
 Give this to a coding agent. It finds out why your internet is slow and, with your yes, makes it better.
 
+**Did it help you?** Please press **Star** at the top of this page. It helps other people find it.
+
 Built on the wifi-tuner kit by **Omar M. El Monayar**. See [what changed from his original](CHANGES-FROM-ORIGINAL.md) and [which files are his](NOTICE.md).
 
 Only want to see what is wrong, without AI? Use the separate [Wifi ProMax](https://github.com/esomatrix/wifi-promax) project instead.
