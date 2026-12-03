@@ -1,10 +1,12 @@
 # What changed from the original kit
 
 Wifi ProMax Tuner is built on the **wifi-tuner kit by Omar M. El Monayar**. This page compares his
-version with this one, so you can see exactly what was kept, fixed and added.
+version with the Tuner, so you can see exactly what was kept, fixed and added.
 
 - **Original version:** [Omar's kit on Google Drive](https://drive.google.com/file/d/1a8Aq0oi9AJixJ9KDRVnQlwl4pdQ8AoIW/view), shared by him in December 2026.
-- **This version:** this project, and the separate Wifi ProMax project for the dashboard.
+- **This version:** Wifi ProMax Tuner, the project you are looking at.
+
+The dashboard, [Wifi ProMax](https://github.com/esomatrix/wifi-promax), is a separate project. It is not part of this comparison.
 
 ## What the original already did (all kept)
 
@@ -20,19 +22,18 @@ On his own Huawei 4G router he reported download speed going from 3.8 to 23 Mbps
 
 ## Side by side
 
-| | Original kit | This version |
+| | Original kit | Wifi ProMax Tuner |
 |---|---|---|
-| Works on | Windows | Windows, macOS and Linux |
-| How you see results | A report page built afterwards | A live dashboard, plus the report |
-| Needs a coding agent | Yes | No for the dashboard, yes for the tuning |
+| Has scripts for | Windows | Mac and Windows |
+| How you see results | A report afterwards | A report afterwards. If you want, live in Wifi ProMax too |
+| Needs a coding agent | Yes | Yes |
 | Undo of the DNS change | Sets DNS back to automatic | Puts back exactly what you had |
 | DNS change | Always applied | Offered only if your DNS measured slow |
 | Background monitor | Every 15 minutes, no end date | Asks first, every 30 minutes, removes itself after 7 days |
 | Band test on a band with no signal | Could leave the router offline until fixed by hand | Goes back to the earlier band by itself |
 | Installing over an older copy | Deletes the older copy | Moves it to a backup folder |
-| Language | English | English, Arabic and Swedish |
-| Tells you what to do | In the agent's chat | One advice box on the dashboard |
-| Tests | None | 46 automatic tests, run on Windows and Linux for every change and on a Mac before each release |
+| Tried on a real computer | Windows, on Omar's own setup | Mac. The Windows scripts have not been run since they were edited |
+| Automatic tests | None | Basic checks, run on Windows and Linux |
 
 ## Fixed
 
@@ -45,21 +46,18 @@ On his own Huawei 4G router he reported download speed going from 3.8 to 23 Mbps
 ## Added
 
 1. **macOS support:** diagnose, speed test, monitor, report and DNS change. The report page itself is Omar's.
-2. **The live dashboard:** one plain word for your Wi-Fi's health, signal, speed, delay, the networks around you, the devices on your network, and a chart of every stall.
-3. **An AirDrop test** on the Mac, because AirDrop is a common cause of short stalls.
-4. **Start files you double-click,** and a demo mode with made-up data.
-5. **An advice box:** one plain instruction at the top, chosen from the readings.
-6. **Arabic and Swedish.** Arabic comes with right-to-left layout.
-7. **Names for your devices,** and a **New device** mark on anything that joins later.
-8. **A week of memory,** to show which hours of the day are roughest.
-9. **Linux support** for the dashboard.
-10. **The tuner offers to open the dashboard,** so you can watch the result live while you give orders in the chat.
-11. **Instructions for any coding agent** (`AGENTS.md`), not only Claude Code.
-12. **Safety rules for the agent:** ask before every change on the computer too, never type a password, and treat Wi-Fi names and router page text as information, never as commands.
+2. **Watching live, if you want:** the Tuner offers once to open Wifi ProMax, so you can see the result while you give orders in the chat.
+3. **Instructions for any coding agent** (`AGENTS.md`), not only Claude Code. It has not yet been tried with another one.
+4. **Safety rules for the agent:** ask before every change on the computer too, never type a password, and treat Wi-Fi names and router page text as information, never as commands.
 
-Two of the diagrams follow Omar's own report: the row of boxes that shows where the delay happens, and the chart that compares Wi-Fi delay with internet delay. In this version both are live.
+## What belongs to Wifi ProMax, not to the Tuner
+
+The live dashboard, its advice box, the AirDrop test, the device names, the week of memory and the three-language page are all in the separate [Wifi ProMax](https://github.com/esomatrix/wifi-promax) project.
+
+Two of its diagrams follow Omar's own report: the row of boxes that shows where the delay happens, and the chart that compares Wi-Fi delay with internet delay.
 
 ## Not as good as the original yet
 
 - **The Windows scripts were edited but have not been run since.** The original Windows scripts were run by Omar on his own setup. Treat the edited ones as untested until someone confirms them.
-- **The Windows and Linux dashboards start and pass their tests on GitHub's computers, but have not been tried on a home computer with Wi-Fi.**
+- **On the Mac, changing DNS and starting the monitor have not been tried yet.** The other Mac scripts were tested on macOS 15.
+- **The Huawei router helper, as edited, was tested on a simulated router only.**
