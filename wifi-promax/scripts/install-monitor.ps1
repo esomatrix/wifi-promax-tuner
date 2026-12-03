@@ -1,4 +1,4 @@
-# Installs ProMax Tuner to %LOCALAPPDATA%\WifiTuner and takes a sample every 30 min while you're logged in.
+# Installs Wifi ProMax Tuner to %LOCALAPPDATA%\WifiTuner and takes a sample every 30 min while you're logged in.
 # The task stops by itself after 7 days, so it cannot keep using mobile data forever.
 # Data use: about 2 MB per sample = roughly 96 MB a day if the PC is on all day.
 #   Lighter:  .\install-monitor.ps1 -EveryMinutes 60 -DownloadBytes 1000000   (about 24 MB a day)

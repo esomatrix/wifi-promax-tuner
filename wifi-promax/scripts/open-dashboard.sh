@@ -1,5 +1,5 @@
 #!/bin/sh
-# Opens Wifi Dashboard ProMax next to the tuning, on macOS and Linux. It only watches.
+# Opens Wifi ProMax next to the tuning, on macOS and Linux. It only watches.
 #   sh open-dashboard.sh --check   says whether it is on this computer. Changes nothing.
 #   sh open-dashboard.sh           starts it and opens the browser. Downloads it first if needed (about 50 KB).
 #   sh open-dashboard.sh --stop    stops the copy this script started.
@@ -11,7 +11,7 @@ HERE=$(cd "$(dirname "$0")/.." && pwd)
 case "$(uname -s)" in Darwin) SYSTEM=mac ;; *) SYSTEM=linux ;; esac
 ZIP_URL="https://github.com/esomatrix/wifi-promax/releases/latest/download/wifi-promax-$SYSTEM.zip"
 
-answers() { curl -s --max-time 5 "$URL" 2>/dev/null | grep -q "Wifi Dashboard ProMax"; }
+answers() { curl -s --max-time 5 "$URL" 2>/dev/null | grep -qE "Wifi (Dashboard )?ProMax</h1>"; }
 
 find_it() {
   for d in "$HERE/dashboard" "$HOME_DIR/dashboard"; do

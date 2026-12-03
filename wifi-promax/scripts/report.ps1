@@ -7,7 +7,7 @@ if ($json -notmatch '^\[') { $json = "[$json]" }
 $out = Join-Path $DataDir 'report.html'
 $html = @'
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ProMax Tuner Report</title>
+<title>Wifi ProMax Tuner Report</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <style>
 :root{--bg:#f7f7f5;--card:#fff;--fg:#1d1d1f;--mut:#6b6b6b;--bd:#e4e4e0;--good:#2e7d4f;--bad:#c0392b;--warn:#b7791f}
@@ -22,7 +22,7 @@ h1{font-size:22px;margin:0 0 4px}.sub{color:var(--mut);margin:0 0 20px}
 .card h2{font-size:15px;margin:0 0 8px}ul{margin:0;padding-left:18px}li{margin:4px 0}
 .good{color:var(--good)}.bad{color:var(--bad)}.warn{color:var(--warn)}
 </style></head><body><main>
-<h1>ProMax Tuner</h1><p class="sub" id="sub"></p>
+<h1>Wifi ProMax Tuner</h1><p class="sub" id="sub"></p>
 <div class="tiles" id="tiles"></div>
 <div class="card" style="margin-bottom:12px"><h2>Diagnosis</h2><ul id="dx"></ul></div>
 <div class="grid">

@@ -1,4 +1,4 @@
-# Opens Wifi Dashboard ProMax next to the tuning, on Windows. It only watches.
+# Opens Wifi ProMax next to the tuning, on Windows. It only watches.
 #   pwsh -NoProfile -File open-dashboard.ps1 -Check   says whether it is on this computer. Changes nothing.
 #   pwsh -NoProfile -File open-dashboard.ps1          starts it and opens the browser. Downloads it first if needed (about 50 KB).
 #   pwsh -NoProfile -File open-dashboard.ps1 -Stop    stops the copy this script started.
@@ -12,7 +12,7 @@ $here = Split-Path $PSScriptRoot -Parent
 $zipUrl = 'https://github.com/esomatrix/wifi-promax/releases/latest/download/wifi-promax-windows.zip'
 
 function Test-Answers {
-  try { (Invoke-WebRequest -Uri $url -TimeoutSec 5 -UseBasicParsing).Content -match 'Wifi Dashboard ProMax' } catch { $false }
+  try { (Invoke-WebRequest -Uri $url -TimeoutSec 5 -UseBasicParsing).Content -match 'Wifi (Dashboard )?ProMax</h1>' } catch { $false }
 }
 function Find-It {
   foreach ($d in (Join-Path $here 'dashboard'), (Join-Path $homeDir 'dashboard')) {
