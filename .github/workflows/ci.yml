@@ -1,0 +1,31 @@
+name: checks
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Shell scripts can be read
+        if: runner.os == 'macOS'
+        run: for f in install.sh wifi-promax/scripts/mac/*.sh; do bash -n "$f"; done
+      - name: PowerShell scripts can be read
+        shell: pwsh
+        run: |
+          $bad = 0
+          Get-ChildItem -Recurse -Filter *.ps1 | ForEach-Object {
+            $errors = $null
+            [void][System.Management.Automation.Language.Parser]::ParseFile($_.FullName, [ref]$null, [ref]$errors)
+            if ($errors) { $bad++; Write-Host $_.FullName; $errors | ForEach-Object { Write-Host $_.Message } }
+          }
+          exit $bad
+      - name: Router helper can be read
+        run: node --check wifi-promax/scripts/huawei-lte.js
