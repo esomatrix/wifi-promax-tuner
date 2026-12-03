@@ -24,7 +24,7 @@ Claude Code. Thank you, Omar: the idea, the skill's phases and the router work a
 
 ## License
 
-The MIT license in `LICENSE-NEW-FILES.txt` covers the files written new for this project, and our own work in the macOS scripts.
+The MIT license in `NEW-FILES-TERMS.txt` covers the files written new for this project, and our own work in the macOS scripts.
 
 The files from Omar's kit remain his. The kit itself carried no written license. They are included
 here with credit, on the understanding that he shared them for everyone to use. If he asks for a

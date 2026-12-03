@@ -47,4 +47,4 @@ It helps most on 4G routers, especially Huawei. On other routers it mainly finds
 
 ## License
 
-[LICENSE-NEW-FILES.txt](LICENSE-NEW-FILES.txt) (MIT) covers the new files only. Omar's files remain his. [NOTICE.md](NOTICE.md) lists them.
+[NEW-FILES-TERMS.txt](NEW-FILES-TERMS.txt) (MIT) covers the new files only. Omar's files remain his. [NOTICE.md](NOTICE.md) lists them.
