@@ -22,7 +22,7 @@ Paths inside it start from the `wifi-promax/` folder. Use full paths when you ru
 | Windows | `pwsh -NoProfile -File wifi-promax/scripts/diagnose.ps1` (needs PowerShell 7) |
 | Linux | No script. Use the commands in `wifi-promax/reference/other-os.md` |
 
-You do not need to install anything. Skip `install.sh` and `install.ps1`: they are only for Claude Code.
+You do not need to install anything to start. After you explain what you found, offer the live dashboard once, as the guide says, and only open it after a yes. Skip `install.sh` and `install.ps1`: they are only for Claude Code.
 
 ## 3. Rules that never change
 

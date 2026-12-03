@@ -9,7 +9,7 @@ Claude Code. Thank you, Omar: the idea, the skill's phases and the router work a
 
 - `wifi-promax/SKILL.md`
 - `wifi-promax/reference/routers.md`, `wifi-promax/reference/signal.md`, `wifi-promax/reference/other-os.md`
-- `wifi-promax/scripts/*.ps1`
+- `wifi-promax/scripts/*.ps1`, except `open-dashboard.ps1`
 - `wifi-promax/scripts/huawei-lte.js`
 - `wifi-promax/scripts/mac/report-template.html` (his Windows report page, almost unchanged)
 - `install.ps1`
@@ -21,6 +21,7 @@ Claude Code. Thank you, Omar: the idea, the skill's phases and the router work a
 ## Files written new for this project
 
 - `AGENTS.md`, `install.sh`, `.github/`
+- `wifi-promax/scripts/open-dashboard.sh` and `open-dashboard.ps1`
 
 ## License
 

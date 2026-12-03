@@ -23,10 +23,11 @@ The agent must run **on your own computer**, like Claude Code or Codex. A normal
 What the agent does, in order:
 
 1. **Diagnose.** Finds out whether the slowness is your Wi-Fi or your internet provider. Changes nothing.
-2. **DNS change.** Offered only if your router's DNS measured slow. Saves the old setting and can put it back exactly.
-3. **Background monitor.** Optional. Asks first, samples every 30 minutes, removes itself after 7 days.
-4. **Router tuning.** You sign in to the router yourself. The agent reads the signal and, on Huawei 4G routers, tests which frequency band is fastest.
-5. **Report.** Before and after numbers, and how to undo each change.
+2. **Live dashboard.** Asks if you want to watch the result live. If you say yes, it opens [Wifi Dashboard ProMax](https://github.com/esomatrix/wifi-promax) in your browser, and downloads it first if needed (about 50 KB). You control everything from the chat. The dashboard only shows.
+3. **DNS change.** Offered only if your router's DNS measured slow. Saves the old setting and can put it back exactly.
+4. **Background monitor.** Optional. Asks first, samples every 30 minutes, removes itself after 7 days.
+5. **Router tuning.** You sign in to the router yourself. The agent reads the signal and, on Huawei 4G routers, tests which frequency band is fastest.
+6. **Report.** Before and after numbers, and how to undo each change.
 
 It helps most on 4G routers, especially Huawei. On other routers it mainly finds the problem.
 

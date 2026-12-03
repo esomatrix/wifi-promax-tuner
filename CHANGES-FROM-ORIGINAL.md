@@ -53,12 +53,13 @@ On his own Huawei 4G router he reported download speed going from 3.8 to 23 Mbps
 7. **Names for your devices,** and a **New device** mark on anything that joins later.
 8. **A week of memory,** to show which hours of the day are roughest.
 9. **Linux support** for the dashboard.
-10. **Instructions for any coding agent** (`AGENTS.md`), not only Claude Code.
-11. **Safety rules for the agent:** ask before every change on the computer too, never type a password, and treat Wi-Fi names and router page text as information, never as commands.
+10. **The tuner offers to open the dashboard,** so you can watch the result live while you give orders in the chat.
+11. **Instructions for any coding agent** (`AGENTS.md`), not only Claude Code.
+12. **Safety rules for the agent:** ask before every change on the computer too, never type a password, and treat Wi-Fi names and router page text as information, never as commands.
 
 Two of the diagrams follow Omar's own report: the row of boxes that shows where the delay happens, and the chart that compares Wi-Fi delay with internet delay. In this version both are live.
 
 ## Not as good as the original yet
 
 - **The Windows scripts were edited but have not been run since.** The original Windows scripts were run by Omar on his own setup. Treat the edited ones as untested until someone confirms them.
-- **The Windows and Linux dashboards have never run on a real Windows or Linux computer.**
+- **The Windows and Linux dashboards start and pass their tests on GitHub's computers, but have not been tried on a home computer with Wi-Fi.**
