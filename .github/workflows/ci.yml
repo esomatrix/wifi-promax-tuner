@@ -11,12 +11,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-latest, windows-latest]
+        os: [macos-latest, windows-latest, ubuntu-latest]
+    env:
+      WIFITUNER_NO_BROWSER: "1"
     steps:
       - uses: actions/checkout@v4
       - name: Shell scripts can be read
-        if: runner.os == 'macOS'
-        run: for f in install.sh wifi-promax/scripts/mac/*.sh; do bash -n "$f"; done
+        if: runner.os != 'Windows'
+        run: for f in install.sh wifi-promax/scripts/*.sh wifi-promax/scripts/mac/*.sh; do bash -n "$f"; done
       - name: PowerShell scripts can be read
         shell: pwsh
         run: |
@@ -29,3 +31,25 @@ jobs:
           exit $bad
       - name: Router helper can be read
         run: node --check wifi-promax/scripts/huawei-lte.js
+      - name: The dashboard downloads, opens and stops
+        if: runner.os != 'Windows'
+        run: |
+          d=wifi-promax/scripts/open-dashboard.sh
+          sh $d --check | grep "NOT HERE"
+          sh $d | grep "RUNNING"
+          sh $d --check | grep "RUNNING"
+          sh $d --stop | grep "STOPPED"
+          sleep 2
+          sh $d --check | grep "FOUND"
+      - name: The dashboard downloads, opens and stops (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $d = "wifi-promax/scripts/open-dashboard.ps1"
+          function Expect($word, $out) { Write-Host $out; if ("$out" -notmatch $word) { throw "expected $word" } }
+          Expect "NOT HERE" (pwsh -NoProfile -File $d -Check)
+          Expect "RUNNING" (pwsh -NoProfile -File $d)
+          Expect "RUNNING" (pwsh -NoProfile -File $d -Check)
+          Expect "STOPPED" (pwsh -NoProfile -File $d -Stop)
+          Start-Sleep 2
+          Expect "FOUND" (pwsh -NoProfile -File $d -Check)
