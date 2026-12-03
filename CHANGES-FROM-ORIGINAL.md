@@ -32,7 +32,7 @@ On his own Huawei 4G router he reported download speed going from 3.8 to 23 Mbps
 | Installing over an older copy | Deletes the older copy | Moves it to a backup folder |
 | Language | English | English, Arabic and Swedish |
 | Tells you what to do | In the agent's chat | One advice box on the dashboard |
-| Tests | None | 36 automatic tests, run on macOS, Windows and Linux for every change |
+| Tests | None | 41 automatic tests, run on macOS, Windows and Linux for every change |
 
 ## Fixed
 
