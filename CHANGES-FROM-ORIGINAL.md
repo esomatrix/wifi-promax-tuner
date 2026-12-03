@@ -1,6 +1,6 @@
 # What changed from the original kit
 
-ProMax Tuner is built on the **wifi-tuner kit by Omar M. El Monayar**. This page compares his
+Wifi ProMax Tuner is built on the **wifi-tuner kit by Omar M. El Monayar**. This page compares his
 version with this one, so you can see exactly what was kept, fixed and added.
 
 - **Original version:** [Omar's kit on Google Drive](https://drive.google.com/file/d/1a8Aq0oi9AJixJ9KDRVnQlwl4pdQ8AoIW/view), shared by him in December 2026.
