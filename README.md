@@ -16,7 +16,7 @@ You do not download this part yourself. Copy one sentence and give it to your co
 |---|---|
 | English | `Open https://github.com/esomatrix/wifi-promax-tuner, read AGENTS.md and follow it on this computer. Find out why my internet is slow. Measure first, and ask me before every change.` |
 | العربية | `افتح https://github.com/esomatrix/wifi-promax-tuner واقرأ AGENTS.md ونفّذه على هذا الكمبيوتر. شوف سبب بطء الإنترنت عندي. قيس أول، واسألني قبل أي تغيير.` |
-| Svenska | `Öppna https://github.com/esomatrix/wifi-promax-tuner, läs AGENTS.md och följ den på den här datorn. Ta reda på varför mitt internet är långsamt. Mät först och fråga mig före varje ändring.` |
+| Svenska | `Öppna https://github.com/esomatrix/wifi-promax-tuner, läs AGENTS.md och följ instruktionerna på den här datorn. Ta reda på varför mitt internet är långsamt. Mät först och fråga mig före varje ändring.` |
 
 The agent must run **on your own computer**, like Claude Code or Codex. A normal chat website cannot reach your network.
 
