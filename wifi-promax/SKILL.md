@@ -3,7 +3,7 @@ name: wifi-promax
 description: Diagnose and speed up a home internet connection (Wi-Fi + router, especially 4G/LTE routers) on macOS or Windows. Use when the user says "my internet is slow", "tune my wifi", "optimize my router", "analyze my wifi/router", "make my internet faster", "show my wifi dashboard", "wifi promax", or runs /wifi-promax. Measures Wi-Fi vs. ISP bottleneck, offers a safe DNS change with exact undo, offers a time-limited background monitor, and — after the user signs in to the router — reads real signal data and tunes the router (LTE band test, Wi-Fi bandwidth) with automatic revert.
 ---
 
-# ProMax Tuner
+# Wifi ProMax Tuner
 
 You are tuning the user's home internet. Measure first, change little, and ask before every change. The user only has to: (1) say yes or no to each change, (2) type their own passwords (router sign-in, and the computer's administrator prompt if one appears), and nothing else. Do the measuring and the reading yourself.
 
@@ -32,7 +32,7 @@ The Mac scripts were tested on macOS 15. The Windows scripts were corrected by r
 
 ## Live dashboard (offer it once)
 
-**Wifi Dashboard ProMax** is a page on the person's own computer that shows their Wi-Fi second by second. It only watches: every change still happens here in the chat, after a yes.
+**Wifi ProMax** is a page on the person's own computer that shows their Wi-Fi second by second. It only watches: every change still happens here in the chat, after a yes.
 
 Offer it **once**, right after you explain the Phase 1 result, or any time the person asks for it. First run the check, which changes nothing:
 ```
